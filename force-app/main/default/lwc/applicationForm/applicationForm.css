@@ -1,0 +1,42 @@
+:host {
+    display: block;
+    background-color: #f0f2f5;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    max-width: 650px;
+    margin: 0 auto;
+}
+.section-card {
+    background-color: #ffffff;
+    border-radius: 1rem;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+.section-heading {
+    color: #032d60;
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #d8dde6;
+    padding-bottom: 0.5rem;
+}
+.button-wrapper {
+    display: flex;
+    justify-content: flex-end;
+}
+.success-message {
+    color: #2e844a;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.error-message {
+    color: #ba0517;
+    font-weight: 600;
+    font-size: 1rem;
+}
+.spinner-container {
+    margin-top: 1.5rem;
+}

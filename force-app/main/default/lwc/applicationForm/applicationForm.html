@@ -1,0 +1,84 @@
+<template>
+    <div class="section-card">
+        <lightning-card title="Job Application Form" icon-name="standard:contact">
+            <div class="slds-p-around_medium">
+
+                <!-- Candidate Details -->
+                <div class="section-card">
+                    <h2 class="section-heading">Your Details</h2>
+
+                    <lightning-input
+                        label="First Name"
+                        value={firstName}
+                        onchange={handleFirstNameChange}
+                        required
+                        class="slds-m-bottom_small"
+                    ></lightning-input>
+
+                    <lightning-input
+                        label="Last Name"
+                        value={lastName}
+                        onchange={handleLastNameChange}
+                        required
+                        class="slds-m-bottom_small"
+                    ></lightning-input>
+
+                    <lightning-input
+                        label="Email Address"
+                        type="email"
+                        value={applicantEmail}
+                        onchange={handleEmailChange}
+                        required
+                        class="slds-m-bottom_small"
+                    ></lightning-input>
+
+                    <lightning-input
+                        label="Phone Number"
+                        type="tel"
+                        value={applicantPhone}
+                        onchange={handlePhoneChange}
+                        class="slds-m-bottom_small"
+                    ></lightning-input>
+                </div>
+
+                <!-- Application Details -->
+                <div class="section-card">
+                    <h2 class="section-heading">Application Details</h2>
+
+                    <lightning-combobox
+                        label="Position Applying For"
+                        value={selectedPositionId}
+                        placeholder="Select a Position"
+                        options={positionOptions}
+                        onchange={handlePositionChange}
+                        required
+                        class="slds-m-bottom_small"
+                    ></lightning-combobox>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="button-wrapper slds-m-top_medium">
+                    <lightning-button
+                        label="Submit Application"
+                        variant="brand"
+                        onclick={handleSubmit}
+                    ></lightning-button>
+                </div>
+
+                <!-- Spinner -->
+                <template if:true={isLoading}>
+                    <div class="spinner-container">
+                        <lightning-spinner alternative-text="Submitting Application" size="medium"></lightning-spinner>
+                    </div>
+                </template>
+
+                <!-- Success/Error Message -->
+                <template if:true={message}>
+                    <div class="slds-m-top_medium">
+                        <p class={messageClass}>{message}</p>
+                    </div>
+                </template>
+            </div>
+        </lightning-card>
+    </div>
+</template>

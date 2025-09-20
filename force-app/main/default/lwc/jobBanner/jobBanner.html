@@ -1,0 +1,9 @@
+<template>
+    <template if:true={hasRecentJobs}>
+        <div class="slds-notify slds-notify_alert slds-theme_alert-texture slds-theme_info" role="alert">
+            <span class="slds-assistive-text">Info</span>
+            <strong>🔔 {recentJobCount} New Job{jobLabel} Posted This Week –</strong>
+            <a href="/lightning/o/Job_Posting__c/list" class="slds-text-link_bold" target="_blank">View Now</a>
+        </div>
+    </template>
+</template>
